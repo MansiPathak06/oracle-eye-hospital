@@ -1,4 +1,4 @@
-import Chairman from "../../public/images/chairman_message.jpg";
+import Chairman from "../assets/Image.jpeg";
 
 const Chairmanmessage = () => {
   return (

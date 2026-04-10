@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from 'react';
 import { ChevronLeft, ChevronRight, ArrowRight } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 
-import doctor1 from '../assets/girgesh.jpeg';
+import doctor1 from '../assets/Image.jpeg';
 import doctor2 from '../assets/middle_doctor.jpg';
 import doctor3 from '../assets/dr.jayant_guha.jpg';
 

@@ -1,7 +1,7 @@
 import { Phone, ChevronLeft, ChevronRight, Eye, Award, Users, Clock } from 'lucide-react';
 import { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
-import Image from '../assets/Image.jpg';
+import Image from '../assets/Image.jpeg';
 
 export default function Hero() {
     const [currentSlide, setCurrentSlide] = useState(0);
