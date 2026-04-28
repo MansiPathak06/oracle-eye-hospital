@@ -6,13 +6,13 @@ import { useNavigate } from 'react-router-dom';
 
 
 const officeHours = [
-  { day: "Monday", time: "08:00AM - 8:00PM" },
-  { day: "Tuesday", time: "08:00AM - 8:00PM" },
-  { day: "Wednesday", time: "08:00AM - 8:00PM" },
-  { day: "Thursday", time: "08:00AM - 8:00PM" },
-  { day: "Friday", time: "08:00AM - 8:00PM" },
-  { day: "Saturday", time: "08:00AM - 8:00PM" },
-  { day: "Sunday", time: "10:00AM - 4:00PM" }
+  { day: "Monday", time: "09:00AM - 7:00PM" },
+  { day: "Tuesday", time: "09:00AM - 7:00PM" },
+  { day: "Wednesday", time: "09:00AM - 7:00PM" },
+  { day: "Thursday", time: "09:00AM - 7:00PM" },
+  { day: "Friday", time: "09:00AM - 7:00PM" },
+  { day: "Saturday", time: "09:00AM - 7:00PM" },
+  
 ];
 
 const CharitableWingContent = () => {
@@ -244,16 +244,31 @@ const CharitableWingContent = () => {
               <div className="mt-8 pt-6 border-t border-gray-200">
                 <div className="space-y-4">
                   <div className="flex items-start">
-                    <MapPin className="w-5 h-5 text-purple-600 mr-3 mt-0.5" />
-                    <div>
-                      <p className="font-semibold text-gray-800">Address</p>
-                      <p className="text-sm text-gray-600">
-                        181 Ram Ganga Vihar, Phase 1 MDA,<br />
-                        Near Yuvraj Residency, Moradabad<br />
-                        (UP) 244105
-                      </p>
-                    </div>
-                  </div>
+  <MapPin className="w-5 h-5 text-purple-600 mr-3 mt-0.5" />
+
+  <div className="flex flex-col gap-3">
+    
+    {/* Address 1 */}
+    <div>
+      <p className="font-semibold text-gray-800">Address</p>
+      <p className="text-sm text-gray-600">
+        181 Ram Ganga Vihar, Phase 1 MDA,<br />
+        Near Yuvraj Residency, Moradabad<br />
+        (UP) 244105,
+      </p>
+    </div>
+
+    {/* Address 2 */}
+    <div>
+    
+      <p className="text-sm text-gray-600">
+        High Street, TDI City, Parampara, MDA,<br />
+        Moradabad, Uttar Pradesh.
+      </p>
+    </div>
+
+  </div>
+</div>
 
                   <div className="flex items-center">
                     <Phone className="w-5 h-5 text-purple-600 mr-3" />

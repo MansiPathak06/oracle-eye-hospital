@@ -36,11 +36,11 @@ function BoardofDirectors() {
     },
     {
       id: 4,
-      name: "Dr. Priya Sharma",
+      name: "Dr. Megha Srivastava",
       position: "Director of Operations",
       qualification: "MBBS, MBA",
       experience: "12+ years",
-      specialization: "Glaucoma Surgeon",
+      specialization: "Dental Specialist",
       image: doctor4,
     },
   ];
@@ -86,7 +86,7 @@ function BoardofDirectors() {
     <img
       src={director.image}
       alt={director.name}
-      className="w-full h-full object-cover"
+      className="w-full h-full object-contain"
     />
   </div>
 

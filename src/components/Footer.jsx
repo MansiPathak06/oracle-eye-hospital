@@ -1,5 +1,5 @@
 import React from "react";
-import { MapPin, Phone, Mail, ArrowRight } from "lucide-react";
+import { MapPin, Phone, Mail, ArrowRight, Facebook, Instagram, Linkedin } from "lucide-react";
 import { Link, useNavigate } from "react-router-dom";
 
 export default function Footer() {
@@ -28,17 +28,34 @@ export default function Footer() {
               glaucoma, pediatric ophthalmology, and more.
             </p>
 
-            <div className="flex space-x-3">
-              {["f", "in", "i"].map((item, i) => (
-                <a
-                  key={i}
-                  href="#"
-                  className="w-8 h-8 flex items-center justify-center border border-gray-600 text-gray-300 hover:text-white hover:border-rose-800 transition"
-                >
-                  {item}
-                </a>
-              ))}
-            </div>
+           <div className="flex space-x-3">
+  <a
+    href="https://www.facebook.com/oracleeyehospital/"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="w-8 h-8 flex items-center justify-center border border-gray-600 text-gray-300 hover:text-white hover:border-rose-800 transition"
+  >
+    <Facebook size={16} />
+  </a>
+
+  {/* <a
+    href="https://www.linkedin.com/"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="w-8 h-8 flex items-center justify-center border border-gray-600 text-gray-300 hover:text-white hover:border-rose-800 transition"
+  >
+    <Linkedin size={16} />
+  </a> */}
+
+  <a
+    href="https://www.instagram.com/oracleeyehospital/"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="w-8 h-8 flex items-center justify-center border border-gray-600 text-gray-300 hover:text-white hover:border-rose-800 transition"
+  >
+    <Instagram size={16} />
+  </a>
+</div>
           </div>
 
           {/* Services */}
@@ -73,17 +90,14 @@ export default function Footer() {
 
             <div className="border border-gray-700 p-4 space-y-3">
               <div className="flex justify-between text-sm text-gray-400">
-                <span>Mon - Fri</span>
+                <span>Mon - Sat</span>
                 <span className="text-white">9:00AM - 7:00PM</span>
               </div>
-              <div className="flex justify-between text-sm text-gray-400">
-                <span>Saturday</span>
-                <span className="text-white">9:00AM - 5:00PM</span>
-              </div>
-              <div className="flex justify-between text-sm text-gray-400">
+              
+              {/* <div className="flex justify-between text-sm text-gray-400">
                 <span>Sunday</span>
                 <span className="text-white">10:00AM - 4:00PM</span>
-              </div>
+              </div> */}
 
               <button
                 onClick={handleNavigate}
@@ -98,14 +112,21 @@ export default function Footer() {
         {/* Contact Info */}
         <div className="mt-10 pt-6 border-t border-gray-700 grid md:grid-cols-3 gap-6">
 
-          <div className="flex items-start gap-3">
-            <div className="w-8 h-8 flex items-center justify-center bg-rose-800">
-              <MapPin className="w-4 h-4 text-white" />
-            </div>
-            <p className="text-gray-400 text-sm">
-              181 Ram Ganga Vihar, Phase 1 MDA, Moradabad (UP)
-            </p>
-          </div>
+         <div className="flex items-start gap-3">
+  <div className="w-8 h-8 flex items-center justify-center bg-rose-800">
+    <MapPin className="w-4 h-4 text-white" />
+  </div>
+
+  {/* Wrap both addresses in a column */}
+  <div className="flex flex-col">
+    <p className="text-gray-400 text-sm">
+      181 Ram Ganga Vihar, Phase 1 MDA, Moradabad (UP),
+    </p>
+    <p className="text-gray-400 text-sm">
+      High Street, TDI City, Parampara, MDA, Moradabad (UP).
+    </p>
+  </div>
+</div>
 
           <div className="flex items-start gap-3">
             <div className="w-8 h-8 flex items-center justify-center bg-rose-800">

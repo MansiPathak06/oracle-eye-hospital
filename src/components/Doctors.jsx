@@ -36,7 +36,7 @@ export default function EyeDoctorsTeam() {
         },
         {
             id: 3,
-            name: "Dr Jayant Guha",
+            name: "Dr Rajesh Kumar",
             image: doctor3,
             specialty: "Vitreoretinal Surgeon"
         },
@@ -111,7 +111,7 @@ export default function EyeDoctorsTeam() {
                     )}
 
                     {/* Cards grid */}
-                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px bg-gray-200 border border-gray-200 px-0 sm:px-6">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px  border border-gray-200 px-0 sm:px-6">
                         {getCurrentDoctors().map((doctor, index) => (
                             <div
                                 key={doctor.id}
@@ -131,7 +131,7 @@ export default function EyeDoctorsTeam() {
                                     <img
                                         src={doctor.image}
                                         alt={doctor.name}
-                                        className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
+                                        className="w-full h-full object-contain object-top group-hover:scale-105 transition-transform duration-700"
                                     />
                                     {/* Image overlay on hover */}
                                     <div className="absolute inset-0 bg-rose-900/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />

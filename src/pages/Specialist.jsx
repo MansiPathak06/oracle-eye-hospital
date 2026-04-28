@@ -27,7 +27,7 @@ const doctors = [
         bio: "Specializes in glaucoma treatment and prevention"
     },
     {
-        name: "Dr Jayant Guha",
+        name: "Dr Rajesh Kumar",
         specialty: "Vitreorentinal Surgeon",
         img: [doctor3],
         experience: "18+ Years",
@@ -80,7 +80,7 @@ export default function Specialists() {
 
 
             {/* Enhanced Department Filter Tabs */}
-            <nav className="flex justify-center flex-wrap gap-3 py-8 max-w-6xl mx-auto px-4">
+            {/* <nav className="flex justify-center flex-wrap gap-3 py-8 max-w-6xl mx-auto px-4">
                 {departments.map((dept, index) => (
                     <button
                         key={dept}
@@ -96,7 +96,7 @@ export default function Specialists() {
                         {dept}
                     </button>
                 ))}
-            </nav>
+            </nav> */}
 
 
             {/* Enhanced Doctors Grid */}

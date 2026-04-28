@@ -49,18 +49,34 @@ export default function Contact() {
             </p>
 
             {/* ADDRESS */}
-            <div className="flex gap-3">
-              <div className="w-8 h-8 flex items-center justify-center bg-rose-800 text-white">
-                <MapPin size={16} />
-              </div>
-              <div className="text-sm text-gray-700">
-                <p className="font-medium">Oracle Eye Hospital</p>
-                <p>
-                  181 Ram Ganga Vihar Phase 1 MDA,<br />
-                  Moradabad, Uttar Pradesh 244105
-                </p>
-              </div>
-            </div>
+<div className="flex gap-3">
+  <div className="w-8 h-8 flex items-center justify-center bg-rose-800 text-white">
+    <MapPin size={16} />
+  </div>
+
+  {/* Multiple addresses */}
+  <div className="flex flex-col gap-3 text-sm text-gray-700">
+    
+    {/* Address 1 */}
+    <div>
+      <p className="font-medium">Oracle Eye Hospital</p>
+      <p>
+        181 Ram Ganga Vihar Phase 1 MDA,<br />
+        Moradabad, Uttar Pradesh 244105
+      </p>
+    </div>
+
+    {/* Address 2 */}
+    <div>
+      <p className="font-medium">Oracle Eye Hospital</p>
+      <p>
+        High Street, TDI City, Parampara, MDA,<br />
+        Moradabad, Uttar Pradesh
+      </p>
+    </div>
+
+  </div>
+</div>
 
             {/* EMAIL */}
             <div className="flex gap-3">
@@ -84,23 +100,42 @@ export default function Contact() {
             </div>
 
             {/* SOCIAL */}
-            <div>
-              <p className="text-xs font-medium text-gray-900 mb-2">
-                Follow us
-              </p>
+          <div>
+  <p className="text-xs font-medium text-gray-900 mb-2">
+    Follow us
+  </p>
 
-              <div className="flex gap-2">
-                {[Facebook, Twitter, Instagram, Youtube].map((Icon, i) => (
-                  <a
-                    key={i}
-                    href="#"
-                    className="w-7 h-7 flex items-center justify-center border border-gray-300 text-gray-600 hover:text-rose-800 hover:border-rose-800"
-                  >
-                    <Icon size={14} />
-                  </a>
-                ))}
-              </div>
-            </div>
+  <div className="flex gap-2">
+    {[
+      {
+        icon: Facebook,
+        link: "https://www.facebook.com/oracleeyehospital/",
+      },
+      
+      {
+        icon: Instagram,
+        link: "https://www.instagram.com/oracleeyehospital/", // replace later
+      },
+      {
+        icon: Youtube,
+        link: "https://www.youtube.com/channel/UCzrx964MMTzlFkUdm3rlcwg", // replace later
+      },
+    ].map((item, i) => {
+      const Icon = item.icon;
+      return (
+        <a
+          key={i}
+          href={item.link}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="w-7 h-7 flex items-center justify-center border border-gray-300 text-gray-600 hover:text-rose-800 hover:border-rose-800 transition"
+        >
+          <Icon size={14} />
+        </a>
+      );
+    })}
+  </div>
+</div>
           </div>
 
           {/* RIGHT FORM */}
@@ -190,13 +225,15 @@ export default function Contact() {
       </div>
 
       {/* MAP */}
-      <div className="mx-4 mb-10 border border-gray-200 h-80">
-        <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18..."
-          className="w-full h-full border-0"
-          loading="lazy"
-        ></iframe>
-      </div>
+<div className="mx-4 mb-10 border border-gray-200 h-80">
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d13980.087451357822!2d78.71381520000001!3d28.838209100000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1soracle%20eye%20hospital%20map!5e0!3m2!1sen!2sin!4v1777368966311!5m2!1sen!2sin"
+    className="w-full h-full border-0"
+    loading="lazy"
+    allowFullScreen
+    referrerPolicy="no-referrer-when-downgrade"
+  ></iframe>
+</div>
     </div>
   );
 }
